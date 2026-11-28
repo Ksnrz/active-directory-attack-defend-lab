@@ -1,0 +1,10 @@
+<!-- AD lab: honey SPN rule (Wazuh manager, /var/ossec/etc/rules/local_rules.xml) -->
+<group name="ad_lab,">
+  <rule id="100040" level="13">
+    <if_group>windows</if_group>
+    <field name="win.system.eventID">^4769$</field>
+    <field name="win.eventdata.serviceName">^svc_backup_old$</field>
+    <description>AD lab: honey SPN - มีคนขอ service ticket ของ svc_backup_old (Kerberoasting)</description>
+    <mitre><id>T1558.003</id></mitre>
+  </rule>
+</group>
