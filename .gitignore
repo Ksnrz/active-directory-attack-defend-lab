@@ -3,3 +3,6 @@
 *.ccache
 *.pot
 *.kirbi
+
+# working notes (Thai), not part of the published write-up
+docs/
